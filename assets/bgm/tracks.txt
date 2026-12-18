@@ -9,3 +9,5 @@ bgm-08.mp3 | The Green Orbs - Bike Rides
 bgm-09.mp3 | TrackTribe - The Thought of You
 bgm-10.mp3 | Vibe Tracks - Beat Your Competition
 bgm-11.mp3 | Vibe Tracks - Take You Home Tonight
+bgm-12.mp3 | Quincas Moreira - Rainbow Forest
+bgm-13.mp3 | Silent Partner - Above and Beyond
