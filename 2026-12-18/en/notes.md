@@ -1,33 +1,30 @@
 # 2026-12-18 (Fri) EN Reel notes — @moose.43361742
 
 ## Topic
-Federal student loans: enroll in autopay by Dec. 31, 2026 and the Direct Loan interest rate reduction is 1% (instead of the usual 0.25%) through June 30, 2028.
+Student loans: federal student loan borrowing fell 13% ($3.6 billion) in July-September 2026 vs. a year earlier, the first data since the new 2026 federal loan caps (One Big Beautiful Bill Act) took effect in July 2026.
 
 ## Why it's current
-- Enrollment deadline extended by the U.S. Department of Education to Dec. 31, 2026 (11:59 p.m. ET): 13 days left as of Dec. 18, 2026.
-- Forbes (Dec. 1, 2026) lists it among changes hitting borrowers at year-end.
+- Urban Institute analysis of preliminary U.S. Department of Education data, published Dec. 15, 2026; covered by Higher Ed Dive (Dec. 16, 2026) and The College Investor (Dec. 17, 2026).
 
 ## Hook
-- Kicker "13 DAYS LEFT"; headline "Autopay can cut your loan rate"; key number "1%"; subline "Federal student loans. Only if you act by Dec. 31."
-- Frame 2: Direct Loans on autopay by Dec. 31 get 1% off through June 2028 (usual discount 0.25%).
-- Frame 3: Log in to your loan servicer, check autopay; turn it on by Dec. 31; already on = no action.
+- Kicker "JUST RELEASED" / Headline "Student loan borrowing just dropped" / Key number "−13%" / Subline "Federal loans this fall vs. a year ago"
+- Frame 2: "New caps started in July 2026." Grad PLUS closed to new borrowers, and federal lending fell by $3.6 billion.
+- Frame 3: "Grad school in 2027?" Most grad programs now cap federal loans at $20,500 a year.
 - Music: bgm-05.mp3, Silent Partner - Blue Skies
 
 ## Facts and sources
-- ED press release: "will be eligible for a 1 percent interest rate reduction beginning July 1"; current autopay reduction 0.25%; already-enrolled get "an additional 0.75 percent, bringing the total reduction ... to 1 percent"; through June 30, 2028; Federal Direct Loans (student and parent) disbursed/originated on or after July 1, 2012; defaulted borrowers eligible once back in good standing; must remain in autopay. https://www.ed.gov/about/news/press-release/us-department-of-education-announces-student-loan-interest-rate-reduction (June 2026)
-- Deadline extended from Sept. 30 to Dec. 31, 2026: Forbes, Sept. 29, 2026 https://www.forbes.com/sites/adamminsky/2026/09/29/education-department-extends-student-loan-interest-rate-reduction-deadline-to-end-of-2026/ ; Forbes Dec. 1, 2026 https://www.forbes.com/sites/adamminsky/2026/12/01/major-changes-to-student-loans-will-begin-to-hit-borrowers-in-4-weeks/
-- Caveats: reduction stops if you move to forbearance/deferment or cancel autopay (studentaid.gov guidance cited by Student Loan Planner, Sept. 29, 2026 https://www.studentloanplanner.com/student-loan-autopay-discount/). Usually does not lower the monthly payment; under IDR/RAP the benefit may be small or none (Forbes Oct. 2, 2026). Enrolling after the deadline still gets 0.25%.
-- Context (University Herald, Dec. 17, 2026): at least 7.5 million borrowers told they can't stay on SAVE in 2026.
-- Re-check ED/studentaid.gov before use; note whether the deadline passed or was extended again.
+- Total federal borrowing fell 13% ($3.6B) YoY, July-Sept 2026. Graduate loans -14% ($1.8B, half the dollar decline); Parent PLUS -23% ($1.1B); undergraduate -7%. Pandemic-era comparison: $2.8B drop in 2020-21. Urban calls the data preliminary. https://highereddive.com/news/federal-student-borrowing-drops-13-amid-new-lending-caps-analysis-finds/886114 (Dec. 16, 2026)
+- Urban researchers Kristin Blagg and Jason Cohn; Parent PLUS borrowers down ~15%; undergrad down 9% at publics, 6% at private nonprofits. https://thecollegeinvestor.com/95296/federal-student-loan-borrowing-drops-13-percent/ (Dec. 17, 2026)
+- Urban original: https://www.urban.org/urban-wire/federal-data-indicates-student-borrowing-down-13-percent-fall (not fetched; re-check)
+- Caps (from July 2026): Grad PLUS ended for new borrowers; graduate students $20,500/yr, professional (law, medicine) $50,000/yr; lifetime $100,000 graduate / $200,000 professional; Parent PLUS $20,000/yr per student, $65,000 total per student (before: up to cost of attendance); new Parent PLUS borrowers lose IDR and PSLF access. Sources above (College Investor for annual and Parent PLUS caps, Higher Ed Dive for lifetime caps). Re-check against studentaid.gov before the carousel.
+- Sallie Mae graduate originations up 119% (EdTrust, Q3) — private loans filling the gap. About 28% of recent grad borrowers borrowed above the new caps (Philadelphia Fed, Dec. 2025).
 
 ## Material for tomorrow's carousel (2026-12-19)
-- Second-slide hook idea: "Same loan, same payment. One setting decides if you pay 0.25% or 1% less interest." (yellow: 1%)
-- Math (verified with python; simple-interest approximation, first year):
-  - $30,000 balance at 6.39%: interest ≈ $1,917/yr
-  - With 0.25% off (6.14%): ≈ $1,842/yr
-  - With 1% off (5.39%): ≈ $1,617/yr -> $300/yr less than no discount; $225/yr more saved than 0.25%
-  - Over 18 months (Jan 2027–June 2028), extra vs 0.25%: about $337.50 (simplified, balance held flat)
-  - Student Loan Planner example: $60,000 at 6.8% ≈ $600 saved over two years at 1% vs ≈ $150 at 0.25%
-- Table (discount | rate on 6.39% loan | yearly interest on $30,000): none | 6.39% | $1,917 ; usual autopay | 6.14% | $1,842 ; enrolled by Dec. 31 | 5.39% | $1,617
-- Conditions/exceptions: Direct Loans disbursed on/after July 1, 2012 only (FFEL not named); ends if you cancel autopay or enter forbearance/deferment; monthly payment often unchanged (more goes to principal); IDR/RAP benefit may be small; defaulted loans must be back in good standing; autopay overdraft risk, keep a buffer.
-- Checklist: log in to servicer; confirm autopay is on; check which loans are Direct; keep a cash buffer for the debit date; check your rate on the next statement.
+- Second-slide hook idea: "About 28% of recent grad borrowers took more than the new caps allow. Where does the gap come from now?" (yellow: 28%)
+- Math (verified with python):
+  - Example: master's program costing $40,000/yr (tuition + living) - $20,500 federal cap = $19,500 gap per year; 2 years = $39,000 to cover with savings, work, aid or private loans
+  - 2 years at the cap = $41,000 federal; lifetime cap $100,000 = about 4.9 years at $20,500
+  - Parent PLUS: $20,000/yr and $65,000 total per student
+- Table (loan | before July 2026 | now): Grad PLUS | up to cost of attendance | closed to new borrowers ; Grad Direct Unsub | $20,500/yr | $20,500/yr ($100k lifetime) ; Professional | cost of attendance via Grad PLUS | $50,000/yr ($200k lifetime) ; Parent PLUS | up to cost of attendance | $20,000/yr, $65,000 total
+- Conditions/exceptions: applies to new borrowers (existing borrowers may have a transition period, verify); part-time limits prorated; private loans have no IDR/PSLF and need credit; undergrad Direct Loan limits not the main change.
+- Checklist: check your program's full cost of attendance; subtract the federal cap; ask about scholarships, assistantships, employer tuition help; compare private loan terms carefully; borrow only the gap.
